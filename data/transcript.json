@@ -1,0 +1,64 @@
+[
+  {
+    "speaker": "Scrum Master",
+    "text": "Alright team, let's get started with the standup. bhavana, do you want to go first?"
+  },
+  {
+    "speaker": "Bhavana",
+    "text": "Sure. Yesterday I finished the initial setup of the Garage Week project. I got the Streamlit skeleton up and running and defined the requirements."
+  },
+  {
+    "speaker": "Bhavana",
+    "text": "Today, I'm going to be working on the AI integration. I need to get the OpenAI API call working to summarize the transcripts."
+  },
+  {
+    "speaker": "Bhavana",
+    "text": "No blockers on my end right now."
+  },
+  {
+    "speaker": "Scrum Master",
+    "text": "Great, thanks. John, how about you?"
+  },
+  {
+    "speaker": "John",
+    "text": "Yesterday I was looking into the Microsoft Graph API permissions. It's a bit more complex than we thought to get the admin consent for transcripts."
+  },
+  {
+    "speaker": "John",
+    "text": "So today I'm pivoting to use a developer tenant to bypass those restrictions for the demo."
+  },
+  {
+    "speaker": "John",
+    "text": "I am actually blocked though - I can't seem to get the auth token to work with the new tenant yet. I might need some help debugging the OAuth flow later."
+  },
+  {
+    "speaker": "Bhavana",
+    "text": "I can help you with that after this call, John."
+  },
+  {
+    "speaker": "John",
+    "text": "Thanks, that would be helpful."
+  },
+  {
+    "speaker": "Scrum Master",
+    "text": "Okay, noted on the blocker. Sarah?"
+  },
+  {
+    "speaker": "Sarah",
+    "text": "Yesterday I completed the Slack webhook integration. The notifications are firing correctly now."
+  },
+  {
+    "speaker": "Sarah",
+    "text": "Today I'm just polishing the UI and recording the demo video clips."
+  },
+  {
+    "speaker": "Sarah",
+    "text": "One small issue - the video recording software is lagging a bit, but it's not a hard blocker yet."
+  },
+  {
+    "speaker": "Scrum Master",
+    "text": "Cool. Let's make sure we get that video done by EOD. That's it for today, thanks everyone."
+  }
+]
+
+
